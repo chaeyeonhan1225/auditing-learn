@@ -1,0 +1,24 @@
+### Product List
+GET http://localhost:8080/v1/products
+x-client-id: test-id
+
+### Create Product
+POST http://localhost:8080/v1/products
+x-client-id: test-id
+Content-Type: application/json
+
+{
+  "name": "IPad Pro",
+  "currency": "KRW",
+  "price": 1500000.00
+}
+
+### Update Product
+PATCH http://localhost:8080/v1/products/f461b49a-3c3a-4ea4-b68f-75233838a79b
+x-client-id: update-id
+Content-Type: application/json
+
+{
+  "price": 12.00
+}
+
